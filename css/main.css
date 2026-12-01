@@ -787,6 +787,13 @@ a.tag:hover { filter: brightness(0.97); text-decoration: none; }
   .post-nav .next { text-align: left; }
 }
 
+@media (max-width: 359px) {
+  .nav-inner { padding: 0 .625rem; gap: .375rem; }
+  .nav-links { gap: .5rem; }
+  .nav-right { gap: .375rem; }
+  .nav-links a { white-space: nowrap; }
+}
+
 @media (min-width: 1100px) {
   .toc-mobile { display: none; }
   .post-grid {

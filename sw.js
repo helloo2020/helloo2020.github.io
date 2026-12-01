@@ -1,4 +1,4 @@
-const PRECACHE = 'precache-v14-post';
+const PRECACHE = 'precache-v15-nav';
 const RUNTIME = 'runtime';
 const HOSTNAME_WHITELIST = [self.location.hostname];
 
@@ -17,7 +17,7 @@ const shouldRedirect = (req) =>
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(PRECACHE).then((cache) =>
-      cache.addAll(['/offline.html', '/css/main.css?v=20261129-post', '/js/main.js?v=20261024-toc'])
+      cache.addAll(['/offline.html', '/css/main.css?v=20261201-nav', '/js/main.js?v=20261024-toc'])
     ).then(self.skipWaiting())
   );
 });
